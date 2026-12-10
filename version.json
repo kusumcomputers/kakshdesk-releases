@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "notes": "Initial KakshDesk Desktop & Android release",
+  "desktop": {
+    "version": "1.0.0",
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.0/KakshDesk-Windows-Setup-1.0.0.exe",
+    "notes": "Windows Desktop offline-first + Google Drive sync"
+  },
+  "android": {
+    "version": "1.0.0",
+    "versionCode": 1,
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.0/KakshDesk-v1.0.0.apk",
+    "notes": "Android mobile bottom-bar + offline-first sync"
+  }
+}
