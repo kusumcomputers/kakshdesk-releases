@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "notes": "Fixed topbar & footer on all pages, native Desktop/Android UI, offline Drive sync",
+  "version": "1.0.2",
+  "notes": "Fixed Android Google Drive login (Chrome Custom Tab + Deep Link) with permanent auto-sync",
   "desktop": {
-    "version": "1.0.1",
-    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.1/KakshDesk-Windows-Setup-1.0.1.exe",
-    "notes": "Fixed topbar & status bar across all pages + Trusted Device login"
+    "version": "1.0.2",
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.2/KakshDesk-Windows-Setup-1.0.2.exe",
+    "notes": "Updated release v1.0.2"
   },
   "android": {
-    "version": "1.0.1",
-    "versionCode": 2,
-    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.1/KakshDesk-v1.0.1.apk",
-    "notes": "Fixed header & bottom bar across all pages + offline Drive sync"
+    "version": "1.0.2",
+    "versionCode": 3,
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.2/KakshDesk-v1.0.2.apk",
+    "notes": "Fixed Android Google Drive connect & auto-refresh backup"
   }
 }
