@@ -1,15 +1,15 @@
 {
-  "version": "1.0.2",
-  "notes": "Fixed Android Google Drive login (Chrome Custom Tab + Deep Link) with permanent auto-sync",
+  "version": "1.0.4",
+  "notes": "Android Native PrintManager (Print/Save PDF), Android System Share Sheet (Messenger, FB, WhatsApp, Telegram, PDF), Android Topbar safe-area & 3-row mobile layout",
   "desktop": {
-    "version": "1.0.2",
-    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.2/KakshDesk-Windows-Setup-1.0.2.exe",
-    "notes": "Updated release v1.0.2"
+    "version": "1.0.4",
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.4/KakshDesk-Windows-Setup-1.0.4.exe",
+    "notes": "Print & Share enhancements v1.0.4"
   },
   "android": {
-    "version": "1.0.2",
-    "versionCode": 3,
-    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.2/KakshDesk-v1.0.2.apk",
-    "notes": "Fixed Android Google Drive connect & auto-refresh backup"
+    "version": "1.0.4",
+    "versionCode": 5,
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.4/KakshDesk-v1.0.4.apk",
+    "notes": "Android Native Print/PDF, System Share Sheet (Any App), Camera safe-area & 3-row mobile header"
   }
 }
