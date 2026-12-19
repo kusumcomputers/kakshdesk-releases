@@ -1,15 +1,15 @@
 {
-  "version": "1.0.5",
-  "notes": "Authorized Signature on Fee Receipts, Android Notification Bell text & close fix, Android 15+ dark navigation bar (#0F172A) for 3 system buttons in Day & Dark mode",
+  "version": "1.0.6",
+  "notes": "Android Storage, Camera, GPS & Notification permissions, File Upload fix, Android Back button navigation, On-Screen ID Cards, Two-Way Cloud Chat & Box UI",
   "desktop": {
-    "version": "1.0.5",
-    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.5/KakshDesk-Windows-Setup-1.0.5.exe",
-    "notes": "Authorized Signature on Fee Receipts + UI polish v1.0.5"
+    "version": "1.0.6",
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.6/KakshDesk-Windows-Setup-1.0.6.exe",
+    "notes": "Two-Way Chat, Box Hub UI, QC-to-Lock & v1.0.6 polish"
   },
   "android": {
-    "version": "1.0.5",
-    "versionCode": 6,
-    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.5/KakshDesk-v1.0.5.apk",
-    "notes": "Fee Receipt Signature, Bell Dropdown Fix, Android 15+ Visible 3-Button Nav Bar"
+    "version": "1.0.6",
+    "versionCode": 7,
+    "url": "https://github.com/kusumcomputers/kakshdesk-releases/releases/download/v1.0.6/KakshDesk-v1.0.6.apk",
+    "notes": "File Manager/Photo/Document Upload Permissions, Notification Permission, Back Button Fix, On-Screen ID Card & Two-Way Chat"
   }
 }
